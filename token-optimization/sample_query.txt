@@ -1,0 +1,2 @@
+Explain Python decorators with examples and compare them with Java annotations.
+Include code examples and best practices.
